@@ -4,13 +4,13 @@ This documentation will guide you through using the `fred-py-api` python package
 ### Installation
  1. Create a new python virtual environment:
     ```
-    python3 -m venv env
-    source env/bin/activate
-    pip install -U pip
+    $ python3 -m venv env
+    $ source env/bin/activate
+    $ pip install -U pip
     ```
  2. Install FRED Python API:
     ```
-    pip install fred-py-api
+    $ pip install fred-py-api
     ```
  3. Basic usage:
     ```
