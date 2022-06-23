@@ -1,0 +1,25 @@
+## FRED Python API
+This documentation will guide you through using the `fred-py-api` python package, from installation to fetching datasets & more in notime!
+
+### Installation
+ 1. Create a new python virtual environment:
+    ```
+    python3 -m venv env
+    source env/bin/activate
+    pip install -U pip
+    ```
+ 2. Install FRED Python API:
+    ```
+    pip install fred-py-api
+    ```
+ 3. Basic usage:
+    ```
+    $ export FRED_API_KEY=<your api key>
+    $
+    $ python3
+    $
+    $ >>> from fredapi import FredAPI
+    $ >>> client = FredAPI()
+    $ >>> client.get_series_observations("dff", observation_start="2022-06-01")
+
+    
