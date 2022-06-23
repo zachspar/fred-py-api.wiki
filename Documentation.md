@@ -21,5 +21,6 @@ This documentation will guide you through using the `fred-py-api` python package
     $ >>> from fredapi import FredAPI
     $ >>> client = FredAPI()
     $ >>> client.get_series_observations("dff", observation_start="2022-06-01")
+    ```
 
     
