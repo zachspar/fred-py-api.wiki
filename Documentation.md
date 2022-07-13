@@ -23,5 +23,28 @@ This documentation will guide you through using the `fred-py-api` python package
 ### Usage
 Make sure you have a [FRED](https://fred.stlouisfed.org/docs/api/fred/) API key. If you need to obtain one, please follow the instructions [HERE](https://fred.stlouisfed.org/docs/api/api_key.html).
 
- 1. 
+ 1. Initialize client using environment variables:
+    ```
+    $ export FRED_API_KEY="<your API key>"
+    $ python3
+    $ >>> from fredapi import FredAPI
+    $ >>> client = FredAPI()
+    $ >>> client.get_category()
+    ```
+ 2. Initialize client using an explicit API key:
+    ```
+    $ python3
+    $ >>> from fredapi import FredAPI
+    $ >>> client = FredAPI(api_key="<your API key>")
+    $ >>> client.get_category_tags(15)
+    ```
+ 3. Initialize client using another client object:
+    ```
+    $ python3
+    $ >>> from fredapi import FredAPI
+    $ >>> client = FredAPI(api_key="<your API key>")
+    $ >>> another_client = FredAPI(base_client=client)
+    $ >>> client.get_category_children(15)
+    $ >>> another_client.get_series_observations("GNPCA")
+    ```
     
