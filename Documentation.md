@@ -45,4 +45,12 @@ Make sure you have a [FRED](https://fred.stlouisfed.org/docs/api/fred/) API key.
     $ >>> client.get_category_children(15)
     $ >>> another_client.get_series_observations("GNPCA")
     ```
-    
+
+### Modular API
+This library was designed to be modular, and attempts to follow "[The Zen of Python](https://peps.python.org/pep-0020/)" as closely as possible. Each endpoint namespace in FRED also exists in this library, and can be used separately as its own client.
+
+* Categories
+* Releases
+* Series
+* Sources
+* Tags
