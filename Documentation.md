@@ -20,5 +20,8 @@ This documentation will guide you through using the `fred-py-api` python package
     $ >>> client = FredAPI()
     $ >>> client.get_series_observations("dff", observation_start="2022-06-01")
     ```
+### Usage
+Make sure you have a [FRED](https://fred.stlouisfed.org/docs/api/fred/) API key. If you need to obtain one, please follow the instructions [HERE](https://fred.stlouisfed.org/docs/api/api_key.html).
 
+ 1. 
     
