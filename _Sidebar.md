@@ -1,5 +1,5 @@
 ##### [Home](https://github.com/zachspar/fred-py-api/wiki)
-##### [Documentation](https://github.com/zachspar/fred-py-api/wiki/Documentation)
 ##### [About](https://github.com/zachspar/fred-py-api/wiki/FRED-Python-API)
+##### [Documentation](https://github.com/zachspar/fred-py-api/wiki/Documentation)
 ##### [FRED API Reference](https://fred.stlouisfed.org/docs/api/fred/)
 ##### [FRED Terms of Use](https://fred.stlouisfed.org/docs/api/terms_of_use.html)
