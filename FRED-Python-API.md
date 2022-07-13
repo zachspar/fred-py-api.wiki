@@ -15,3 +15,6 @@ For installation & API reference, please visit the [Documentation](https://githu
 
 ## Why build another library?
 Yes, there are many libraries to choose from when it comes to communicating with FRED. As a matter of fact, you don't even need a library at all! This package serves the purpose of setting you up to receive data from FRED in a matter of seconds. It has no dependencies to `pandas` and does not attempt to process or manipulate the data in any way. This instead allows developers to do what they want, and use any data processing & manipulation technology they like.
+
+### Disclaimer
+This library uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis.
