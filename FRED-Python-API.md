@@ -9,6 +9,7 @@ For installation & API reference, please visit the [Documentation](https://githu
 ## Features
  - A modular & simple Python API.
  - A one-to-one mapping of all FRED API endpoints.
+ - Very little dependencies (no `pandas`).
 
 ## What is FRED?
 ["Federal Reserve Economic Data is a database maintained by the Research division of the Federal Reserve Bank of St. Louis that has more than 816,000 economic time series from various sources."](https://en.wikipedia.org/wiki/Federal_Reserve_Economic_Data)
