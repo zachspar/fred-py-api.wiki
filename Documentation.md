@@ -12,12 +12,10 @@ This documentation will guide you through using the `fred-py-api` python package
     ```
     $ pip install fred-py-api
     ```
- 3. Basic usage:
+ 3. Basic usage using environment variables:
     ```
-    $ export FRED_API_KEY=<your api key>
-    $
+    $ export FRED_API_KEY="<your API key>"
     $ python3
-    $
     $ >>> from fredapi import FredAPI
     $ >>> client = FredAPI()
     $ >>> client.get_series_observations("dff", observation_start="2022-06-01")
