@@ -50,7 +50,38 @@ Make sure you have a [FRED](https://fred.stlouisfed.org/docs/api/fred/) API key.
 This library was designed to be modular, and attempts to follow "[The Zen of Python](https://peps.python.org/pep-0020/)" as closely as possible. Each endpoint namespace in FRED also exists in this library, and can be used separately as its own client.
 
 * Categories
+   ```
+      $ export FRED_API_KEY="<your API key>"
+      $ >>> from fred import FredAPICategories
+      $ >>> categories_client = FredAPICategories()  # only Categories endpoints
+   ```
 * Releases
+   ```
+      $ export FRED_API_KEY="<your API key>"
+      $ >>> from fred import FredAPIReleases
+      $ >>> releases_client = FredAPIReleases()  # only Releases endpoints
+   ```
 * Series
+   ```
+      $ export FRED_API_KEY="<your API key>"
+      $ >>> from fred import FredAPISeries
+      $ >>> series_client = FredAPISeries()  # only Series endpoints
+   ```
 * Sources
+   ```
+      $ export FRED_API_KEY="<your API key>"
+      $ >>> from fred import FredAPISources
+      $ >>> sources_client = FredAPISources()  # only Sources endpoints
+   ```
 * Tags
+   ```
+      $ export FRED_API_KEY="<your API key>"
+      $ >>> from fred import FredAPITags
+      $ >>> tags_client = FredAPITags()  # only Tags endpoints
+   ```
+* General Client
+   ```
+      $ export FRED_API_KEY="<your API key>"
+      $ >>> from fred import FredAPI
+      $ >>> client = FredAPI()  # contains all endpoints
+   ```
