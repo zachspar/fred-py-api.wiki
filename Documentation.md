@@ -85,3 +85,13 @@ This library was designed to be modular, and attempts to follow "[The Zen of Pyt
       $ >>> from fred import FredAPI
       $ >>> client = FredAPI()  # contains all endpoints
    ```
+
+### Categories Namespace:
+ - [fred/category](https://fred.stlouisfed.org/docs/api/fred/category.html)
+    ```
+    $ python3
+    $ >>> 
+    ```
+
+### Releases Namespace:
+TODO FIXME
