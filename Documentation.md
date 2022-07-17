@@ -34,7 +34,7 @@ Make sure you have a [FRED](https://fred.stlouisfed.org/docs/api/fred/) API key.
  2. Initialize client using an explicit API key:
     ```
     >>> from fred import FredAPI
-    >>> client = FredAPI(api_key="<your API key>")
+    >>> client = FredAPI("<your API key>")
     >>> client.get_category_tags(15)
     ```
  3. Initialize client using another client object:
