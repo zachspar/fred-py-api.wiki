@@ -52,49 +52,65 @@ This library was designed to be modular, and attempts to follow "[The Zen of Pyt
 * Categories Client
    ```
       $ export FRED_API_KEY="<your API key>"
-      $ >>> from fred import FredAPICategories
-      $ >>> categories_client = FredAPICategories()  # only Categories endpoints
+      $ python3
+      >>> from fred import FredAPICategories
+      >>> categories_client = FredAPICategories()  # only Categories endpoints
    ```
 * Releases Client
    ```
       $ export FRED_API_KEY="<your API key>"
-      $ >>> from fred import FredAPIReleases
-      $ >>> releases_client = FredAPIReleases()  # only Releases endpoints
+      $ python3
+      >>> from fred import FredAPIReleases
+      >>> releases_client = FredAPIReleases()  # only Releases endpoints
    ```
 * Series Client
    ```
       $ export FRED_API_KEY="<your API key>"
-      $ >>> from fred import FredAPISeries
-      $ >>> series_client = FredAPISeries()  # only Series endpoints
+      $ python3
+      >>> from fred import FredAPISeries
+      >>> series_client = FredAPISeries()  # only Series endpoints
    ```
 * Sources Client
    ```
       $ export FRED_API_KEY="<your API key>"
-      $ >>> from fred import FredAPISources
-      $ >>> sources_client = FredAPISources()  # only Sources endpoints
+      $ python3
+      >>> from fred import FredAPISources
+      >>> sources_client = FredAPISources()  # only Sources endpoints
    ```
 * Tags Client
    ```
       $ export FRED_API_KEY="<your API key>"
-      $ >>> from fred import FredAPITags
-      $ >>> tags_client = FredAPITags()  # only Tags endpoints
+      $ python3
+      >>> from fred import FredAPITags
+      >>> tags_client = FredAPITags()  # only Tags endpoints
    ```
 * General Client
    ```
       $ export FRED_API_KEY="<your API key>"
-      $ >>> from fred import FredAPI
-      $ >>> client = FredAPI()  # contains all endpoints
+      $ python3
+      >>> from fred import FredAPI
+      >>> client = FredAPI()  # contains all endpoints
    ```
 
 ### Categories Namespace
   ```
   $ python3
-  $ >>> from fred import FredAPICategories
-  $ >>> client = FredAPICategories()
+  >>> from fred import FredAPICategories
+  >>> client = FredAPICategories()
   ```
  - [fred/category](https://fred.stlouisfed.org/docs/api/fred/category.html) -> Get a category.
     ```
-    $ >>> client.get_category(125)
+    >>> client.get_category(125)  # JSON
+    {'categories': [{'id': 125, 'name': 'Trade Balance', 'parent_id': 13}]}
+    >>>
+    >>> xml_data = client.get_category(125, file_type="xml")  # XML
+    >>> xml_data
+    <Element 'categories' at 0x103231a90>
+    >>> for category in list(xml_data):
+    ...     print(category.attrib)
+    ... 
+    {'id': '125', 'name': 'Trade Balance', 'parent_id': '13'}
+    >>> 
     ```
 
 ### Releases Namespace
