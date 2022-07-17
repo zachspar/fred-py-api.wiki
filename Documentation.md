@@ -49,31 +49,31 @@ Make sure you have a [FRED](https://fred.stlouisfed.org/docs/api/fred/) API key.
 ### Modular API
 This library was designed to be modular, and attempts to follow "[The Zen of Python](https://peps.python.org/pep-0020/)" as closely as possible. Each endpoint namespace that exists in FRED also exists in this library, and can be used separately as its own client.
 
-* Categories
+* Categories Client
    ```
       $ export FRED_API_KEY="<your API key>"
       $ >>> from fred import FredAPICategories
       $ >>> categories_client = FredAPICategories()  # only Categories endpoints
    ```
-* Releases
+* Releases Client
    ```
       $ export FRED_API_KEY="<your API key>"
       $ >>> from fred import FredAPIReleases
       $ >>> releases_client = FredAPIReleases()  # only Releases endpoints
    ```
-* Series
+* Series Client
    ```
       $ export FRED_API_KEY="<your API key>"
       $ >>> from fred import FredAPISeries
       $ >>> series_client = FredAPISeries()  # only Series endpoints
    ```
-* Sources
+* Sources Client
    ```
       $ export FRED_API_KEY="<your API key>"
       $ >>> from fred import FredAPISources
       $ >>> sources_client = FredAPISources()  # only Sources endpoints
    ```
-* Tags
+* Tags Client
    ```
       $ export FRED_API_KEY="<your API key>"
       $ >>> from fred import FredAPITags
@@ -86,12 +86,25 @@ This library was designed to be modular, and attempts to follow "[The Zen of Pyt
       $ >>> client = FredAPI()  # contains all endpoints
    ```
 
-### Categories Namespace:
- - [fred/category](https://fred.stlouisfed.org/docs/api/fred/category.html)
+### Categories Namespace
+  ```
+  $ python3
+  $ >>> from fred import FredAPICategories
+  $ >>> client = FredAPICategories()
+  ```
+ - [fred/category](https://fred.stlouisfed.org/docs/api/fred/category.html) -> Get a category.
     ```
-    $ python3
-    $ >>> 
+    $ >>> client.get_category(125)
     ```
 
-### Releases Namespace:
+### Releases Namespace
+TODO FIXME
+
+### Series Namespace
+TODO FIXME
+
+### Sources Namespace
+TODO FIXME
+
+### Tags Namespace
 TODO FIXME
