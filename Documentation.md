@@ -98,7 +98,7 @@ This library was designed to be modular, and attempts to follow "[The Zen of Pyt
   >>> from fred import FredAPICategories
   >>> client = FredAPICategories()
   ```
- - [fred/category](https://fred.stlouisfed.org/docs/api/fred/category.html) -> Get a category.
+ - ##### [fred/category](https://fred.stlouisfed.org/docs/api/fred/category.html) -> Get a category.
     ```
     >>> client.get_category(125)  # JSON
     {'categories': [{'id': 125, 'name': 'Trade Balance', 'parent_id': 13}]}
