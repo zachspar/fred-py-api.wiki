@@ -267,9 +267,9 @@ This library was designed to be modular, and attempts to follow "[The Zen of Pyt
 ### Releases Namespace
 ```
   $ python3
-  >>> from fred import FredAPISeries
-  >>> series_client = FredAPISeries()
-  ```
+  >>> from fred import FredAPIReleases
+  >>> client = FredAPIReleases()
+```
 - ##### [fred/releases](https://fred.stlouisfed.org/docs/api/fred/releases.html) -> Get all releases of economic data.
     ```
     >>> client.get_releases(limit = 1)  # JSON
@@ -473,6 +473,11 @@ This library was designed to be modular, and attempts to follow "[The Zen of Pyt
 
 
 ### Series Namespace
+```
+  $ python3
+  >>> from fred import FredAPISeries
+  >>> client = FredAPISeries()
+```
 - ##### [fred/series](https://fred.stlouisfed.org/docs/api/fred/series.html) -> Get an economic data series.
     ```
     >>> client.get_series("GNPCA")  # JSON
@@ -741,6 +746,11 @@ This library was designed to be modular, and attempts to follow "[The Zen of Pyt
     ```
 
 ### Sources Namespace
+```
+  $ python3
+  >>> from fred import FredAPISources
+  >>> client = FredAPISources()
+```
 - ##### [fred/sources](https://fred.stlouisfed.org/docs/api/fred/sources.html) -> Get all sources of economic data.
     ```
     >>> client.get_sources(limit = 1)  # JSON
@@ -793,6 +803,11 @@ This library was designed to be modular, and attempts to follow "[The Zen of Pyt
     ```
 
 ### Tags Namespace
+```
+  $ python3
+  >>> from fred import FredAPITags
+  >>> client = FredAPITags()
+```
 - ##### [fred/tags](https://fred.stlouisfed.org/docs/api/fred/tags.html) -> Get FRED tags.
     ```
     >>> client.get_tags(limit = 1)  # JSON
