@@ -7,6 +7,16 @@ Installation using [`brew`](https://formulae.brew.sh/formula/fred):
     ```
     $ brew install fred
     ```
+ 2. Basic Command-line usage:
+    ```
+    $ export FRED_API_KEY="<your API key>"  # or you can pass the key into the command!
+    $
+    $ fred series get-series-observations --series-id DFF limit=1 sort_order=desc  # will return JSON string by default
+    $
+    $ fred series get-series-observations -i DFF limit=1 sort_order=desc file_type=xml  # will return XML string
+    $
+    $ fred --api-key <your api key> series get-series-observations --series-id DFF limit=1 sort_order=desc
+    ```
 
 Installation using [`pip`](https://pypi.org/project/fred-py-api/):
  1. Create a new python virtual environment:
@@ -19,7 +29,7 @@ Installation using [`pip`](https://pypi.org/project/fred-py-api/):
     ```
     $ pip install fred-py-api
     ```
- 3. Basic usage using environment variables:
+ 3. Basic Python usage using environment variables:
     ```
     $ export FRED_API_KEY="<your API key>"
     $ python3
