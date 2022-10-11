@@ -1,7 +1,14 @@
 ## FRED Python API
-This documentation will guide you through using the `fred-py-api` python package, from installation to fetching datasets & more in notime!
+This documentation will guide you through using the Command-line Interface and the `fred-py-api` python package, from installation to fetching datasets & more in notime!
 
 ### Installation
+Installation using [`brew`](https://formulae.brew.sh/formula/fred):
+ 1. Simple install - one command:
+    ```
+    $ brew install fred
+    ```
+
+Installation using [`pip`](https://pypi.org/project/fred-py-api/):
  1. Create a new python virtual environment:
     ```
     $ python3 -m venv env
@@ -20,7 +27,7 @@ This documentation will guide you through using the `fred-py-api` python package
     >>> client = FredAPI()
     >>> client.get_series_observations("dff", observation_start="2022-06-01")
     ```
-### Usage
+### Python Usage
 Make sure you have a [FRED](https://fred.stlouisfed.org/docs/api/fred/) API key. If you need to obtain one, please follow the instructions [HERE](https://fred.stlouisfed.org/docs/api/api_key.html).
 
  1. Initialize client using environment variables:
