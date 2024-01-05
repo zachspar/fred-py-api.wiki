@@ -76,7 +76,7 @@ Commands:
   get-category-tags          Get FRED tags for a category.
 ```
 
-To see any options that a subcommand has, you can invoke the `--help` option to any of the subcommands within a namespace.
+To see any options that a subcommand has, you can invoke the `--help` option on any of the subcommands within a namespace.
 ```
 $ fred series get-series-observations --help
 Usage: fred series get-series-observations [OPTIONS] [ARGS]...
@@ -87,6 +87,30 @@ Options:
   -i, --series-id TEXT  Series ID.  [required]
   --help                Show this message and exit.
 ```
+
+Additionally, you can pass in _any_ endpoint parameters specified in FRED's documentation as follows (example with a `limit` and `file_type` specified).
+```
+$ fred series get-series-observations -i dff limit=1 file_type=xml
+<observations realtime_start="2024-01-04" realtime_end="2024-01-04" observation_start="1600-01-01" observation_end="9999-12-31" units="lin" output_type="1" file_type="xml" order_by="observation_date" sort_order="asc" count="25389" offset="0" limit="1">
+  <observation realtime_start="2024-01-04" realtime_end="2024-01-04" date="1954-07-01" value="1.13" />
+</observations>
+```
+
+**The default data output format is JSON.**
+
+Some useful examples:
+ - Get latest Fed Funds Rate in JSON
+    ```
+    $ fred series get-series-observations -i dff limit=1 sort_order=desc
+    ```
+ - Get latest Fed Funds Rate in XML
+    ```
+    $ fred series get-series-observations -i dff limit=1 sort_order=desc file_type=xml
+    ```
+ - Redirect output to a file
+    ```
+    $ fred series get-series-observations -i dff limit=1 sort_order=desc file_type=xml > latest-fed-funds-rate.xml
+    ```
 
 ### Python Usage
 Make sure you have a [FRED](https://fred.stlouisfed.org/docs/api/fred/) API key. If you need to obtain one, please follow the instructions [HERE](https://fred.stlouisfed.org/docs/api/api_key.html).
