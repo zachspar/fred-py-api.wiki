@@ -78,7 +78,7 @@ Commands:
 
 To see any options that a subcommand has, you can invoke the `--help` option to any of the subcommands within a namespace.
 ```
-[zspar@tumble:~]$ fred series get-series-observations --help
+$ fred series get-series-observations --help
 Usage: fred series get-series-observations [OPTIONS] [ARGS]...
 
   Get series observations.
