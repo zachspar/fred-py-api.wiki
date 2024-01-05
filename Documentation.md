@@ -60,12 +60,33 @@ Commands:
 To view a namespace's subcommands, you can invoke the `--help` option on any of the namespaces.
 ```
 $ fred categories --help
-Usage: fred categories [OPTIONS] COMMAND [ARGS]...
+Usage: categories [OPTIONS] COMMAND [ARGS]...
 
   Categories CLI Namespace.
 
 Options:
-  --help  Show this message and exit.
+  --api-key TEXT  FRED API key.
+  --help          Show this message and exit.
+
+Commands:
+  get-category               Get a category.
+  get-category-children      Get the child categories.
+  get-category-related       Get related categories.
+  get-category-related-tags  Get related FRED tags for a category.
+  get-category-series        Get series in a category.
+  get-category-tags          Get FRED tags for a category.
+```
+
+**_Note: You can also invoke the subcommand directly for less typing!_**
+```
+$ categories --help
+Usage: categories [OPTIONS] COMMAND [ARGS]...
+
+  Categories CLI Namespace.
+
+Options:
+  --api-key TEXT  FRED API key.
+  --help          Show this message and exit.
 
 Commands:
   get-category               Get a category.
