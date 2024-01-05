@@ -37,6 +37,57 @@ Installation using [`pip`](https://pypi.org/project/fred-py-api/):
     >>> client = FredAPI()
     >>> client.get_series_observations("dff", observation_start="2022-06-01")
     ```
+### CLI Usage
+The FRED CLI includes several namespaces each with their own subcommands.
+```
+$ fred --help
+Usage: fred [OPTIONS] COMMAND [ARGS]...
+
+  CLI for the Federal Reserve Economic Data (FRED).
+
+Options:
+  --api-key TEXT  FRED API key.
+  --help          Show this message and exit.
+
+Commands:
+  categories  Categories CLI Namespace.
+  releases    Releases CLI Namespace.
+  series      Series CLI Namespace.
+  sources     Sources CLI Namespace.
+  tags        Tags CLI Namespace.
+```
+
+To view a namespace's subcommands, you can invoke the `--help` option on any of the namespaces.
+```
+$ fred categories --help
+Usage: fred categories [OPTIONS] COMMAND [ARGS]...
+
+  Categories CLI Namespace.
+
+Options:
+  --help  Show this message and exit.
+
+Commands:
+  get-category               Get a category.
+  get-category-children      Get the child categories.
+  get-category-related       Get related categories.
+  get-category-related-tags  Get related FRED tags for a category.
+  get-category-series        Get series in a category.
+  get-category-tags          Get FRED tags for a category.
+```
+
+To see any options that a subcommand has, you can invoke the `--help` option to any of the subcommands within a namespace.
+```
+[zspar@tumble:~]$ fred series get-series-observations --help
+Usage: fred series get-series-observations [OPTIONS] [ARGS]...
+
+  Get series observations.
+
+Options:
+  -i, --series-id TEXT  Series ID.  [required]
+  --help                Show this message and exit.
+```
+
 ### Python Usage
 Make sure you have a [FRED](https://fred.stlouisfed.org/docs/api/fred/) API key. If you need to obtain one, please follow the instructions [HERE](https://fred.stlouisfed.org/docs/api/api_key.html).
 
