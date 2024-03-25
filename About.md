@@ -3,7 +3,7 @@ Welcome to the FRED Command-line Interface and Python `fred-py-api` wiki!
 
 *Please Note*: This is simply a Command-line Interface & Python API wrapper for communicating with [FRED](https://fred.stlouisfed.org/docs/api/fred/), and does not provide any data of its own.
 
-For installation, Command-line usage, and API reference, please visit the [Documentation](https://github.com/zachspar/fred-py-api/wiki/Documentation).
+For installation, Command-line usage, and API reference, please visit [Usage](https://github.com/zachspar/fred-py-api/wiki/Usage).
 
 
 ## Features
